@@ -1,4 +1,174 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.1">Jekyll</generator><link href="https://www.excl.ornl.gov/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.excl.ornl.gov/" rel="alternate" type="text/html" /><updated>2026-10-28T13:48:04-04:00</updated><id>https://www.excl.ornl.gov/feed.xml</id><title type="html">ExCL</title><subtitle>Website for ExCL.</subtitle><author><name>{&quot;name&quot;=&gt;nil, &quot;avatar&quot;=&gt;nil, &quot;bio&quot;=&gt;nil, &quot;location&quot;=&gt;nil, &quot;email&quot;=&gt;nil, &quot;googlescholar&quot;=&gt;nil, &quot;orcid&quot;=&gt;nil, &quot;bitbucket&quot;=&gt;nil, &quot;github&quot;=&gt;nil, &quot;linkedin&quot;=&gt;nil}</name></author><entry><title type="html">Slurm on ExCL Update: accounts, fair-share priority and GPU defaults</title><link href="https://www.excl.ornl.gov/excl/slurm-update-2026-10/" rel="alternate" type="text/html" title="Slurm on ExCL Update: accounts, fair-share priority and GPU defaults" /><published>2026-10-28T00:00:00-04:00</published><updated>2026-10-28T13:47:56-04:00</updated><id>https://www.excl.ornl.gov/excl/slurm-update-2026-10</id><content type="html" xml:base="https://www.excl.ornl.gov/excl/slurm-update-2026-10/">&lt;p&gt;To share the most popular systems more evenly, we’ve updated how Slurm on ExCL schedules jobs. Nothing is capped, and most job scripts keep working as they are. The &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm&quot;&gt;Slurm quick-start guide&lt;/a&gt; has the details.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.1">Jekyll</generator><link href="https://www.excl.ornl.gov/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.excl.ornl.gov/" rel="alternate" type="text/html" /><updated>2026-12-17T15:26:42-05:00</updated><id>https://www.excl.ornl.gov/feed.xml</id><title type="html">ExCL</title><subtitle>Website for ExCL.</subtitle><author><name>{&quot;name&quot;=&gt;nil, &quot;avatar&quot;=&gt;nil, &quot;bio&quot;=&gt;nil, &quot;location&quot;=&gt;nil, &quot;email&quot;=&gt;nil, &quot;googlescholar&quot;=&gt;nil, &quot;orcid&quot;=&gt;nil, &quot;bitbucket&quot;=&gt;nil, &quot;github&quot;=&gt;nil, &quot;linkedin&quot;=&gt;nil}</name></author><entry><title type="html">ExCL December Meeting 2026</title><link href="https://www.excl.ornl.gov/excl/december-meeting-2026/" rel="alternate" type="text/html" title="ExCL December Meeting 2026" /><published>2026-12-17T00:00:00-05:00</published><updated>2026-12-17T15:26:26-05:00</updated><id>https://www.excl.ornl.gov/excl/december-meeting-2026</id><content type="html" xml:base="https://www.excl.ornl.gov/excl/december-meeting-2026/">&lt;p&gt;December 2026 ExCL meeting slides.&lt;/p&gt;
+
+&lt;!--more--&gt;
+
+&lt;object data=&quot;/assets/presentations/2026-12-december-excl-meeting.pdf&quot; type=&quot;application/pdf&quot; width=&quot;560&quot; height=&quot;700&quot;&gt;&lt;p&gt;It appears that you don&apos;t have a PDF plugin for this browser. You can &lt;a href=&quot;/assets/presentations/2026-12-december-excl-meeting.pdf&quot;&gt;click here to download the PDF file.&lt;/a&gt;&lt;/p&gt;&lt;/object&gt;
+
+&lt;hr /&gt;
+
+&lt;p&gt;Below is a LLM-generated (and reviewed for correctness) summary from the meeting slides.&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;h1 id=&quot;-excl-monthly-update--december-2026&quot;&gt;🚀 ExCL Monthly Update — December 2026&lt;/h1&gt;
+
+&lt;p&gt;This month’s meeting covered the rollout of Slurm-exclusive systems with fair-share priorities, a batch of Slurm quality-of-life improvements, recent system maintenance and accelerator validation, the new Neuromorphic and Experimental Computing Laboratory space at the TRC, updates to the Claude/Codex HPC agent tooling, and a reminder to subscribe to the ExCL calendar.&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;h2 id=&quot;️-slurm-exclusive-system-rollout-and-fair-share-priorities&quot;&gt;⚖️ Slurm-Exclusive System Rollout and Fair-Share Priorities&lt;/h2&gt;
+
+&lt;p&gt;To share the most popular systems more evenly, Slurm on ExCL has been updated to change how jobs are scheduled. Nothing is capped, and most job scripts keep working as they are. The &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm&quot;&gt;Slurm quick-start guide&lt;/a&gt; has the details.&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Slurm accounts are set up for you.&lt;/strong&gt; Every ExCL user now has a Slurm account.
+    &lt;ul&gt;
+      &lt;li&gt;Remove any &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;-A&lt;/code&gt;/&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;--account&lt;/code&gt; from your scripts — a job with an account you don’t belong to is rejected.&lt;/li&gt;
+      &lt;li&gt;See &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm#accounts-are-set-up-for-you&quot;&gt;Accounts are set up for you&lt;/a&gt;.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Fair-share priority.&lt;/strong&gt; When jobs wait for the same resources, users with less recent usage go first.
+    &lt;ul&gt;
+      &lt;li&gt;Usage counts half as much after a week.&lt;/li&gt;
+      &lt;li&gt;Running jobs are never stopped by fair share.&lt;/li&gt;
+      &lt;li&gt;See &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm#fair-share-priority&quot;&gt;Fair-share priority&lt;/a&gt; and &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm#how-are-back-to-back-jobs-counted&quot;&gt;How are back-to-back jobs counted?&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;GPUs count toward usage.&lt;/strong&gt; Each job is “charged” for the largest of its CPUs, memory, and GPUs.
+    &lt;ul&gt;
+      &lt;li&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;hudson&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;maxwell&lt;/code&gt;, and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;faraday&lt;/code&gt; cost 4×, and the &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;-long&lt;/code&gt; partitions cost half.&lt;/li&gt;
+      &lt;li&gt;See &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm#how-usage-is-counted&quot;&gt;How usage is counted&lt;/a&gt;.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Hudson has left the &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;nvidia&lt;/code&gt; partitions.&lt;/strong&gt; Use &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;-p hudson&lt;/code&gt; or &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;-p hudson-long&lt;/code&gt;, or &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;-p nvidia,hudson&lt;/code&gt; for whichever NVIDIA GPU is free first.
+    &lt;ul&gt;
+      &lt;li&gt;See &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm#run-on-a-specific-gpu-interactively&quot;&gt;Run on a specific GPU interactively&lt;/a&gt;.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;GPU jobs get CPUs and memory by default.&lt;/strong&gt; If you request only GPUs, you now get a share of the node’s CPUs and memory per GPU instead of 1 CPU.
+    &lt;ul&gt;
+      &lt;li&gt;See &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm#default-cpus-and-memory-for-gpu-jobs&quot;&gt;Default CPUs and memory for GPU jobs&lt;/a&gt;.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Jobs that can never run are rejected at submit&lt;/strong&gt; (for example, a job over a partition’s time limit) instead of waiting forever.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Preempted &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;-long&lt;/code&gt; jobs get 5 minutes’ warning.&lt;/strong&gt;
+    &lt;ul&gt;
+      &lt;li&gt;See &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm#handling-preemption-gracefully-strongly-recommended&quot;&gt;Handling Preemption Gracefully&lt;/a&gt; for how to catch it.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Check where you stand with &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;sshare -U&lt;/code&gt;, and see the priority of your waiting jobs with &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;sprio -u $USER&lt;/code&gt;.&lt;/li&gt;
+  &lt;li&gt;Nodes currently Slurm-exclusive are &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;maxwell&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;milan2&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;hudson&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;faraday&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;affirmed&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;justify&lt;/code&gt;, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;pharaoh&lt;/code&gt;, and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;secretariat&lt;/code&gt;.
+    &lt;ul&gt;
+      &lt;li&gt;Nodes can be added or removed on request, or will be added as needed.&lt;/li&gt;
+      &lt;li&gt;See &lt;a href=&quot;https://docs.excl.ornl.gov/system-overview#slurm-exclusive-systems&quot;&gt;System Overview — Slurm Exclusive Systems&lt;/a&gt; in the ExCL User Docs.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;hr /&gt;
+
+&lt;h2 id=&quot;️-various-slurm-improvements&quot;&gt;🛠️ Various Slurm Improvements&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;GPU-frequency control — see &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm#lock-gpu-clocks-for-benchmarking&quot;&gt;Slurm — Lock GPU clocks for benchmarking&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;NVIDIA persistence mode is now set to help with benchmarking and quick startup.&lt;/li&gt;
+  &lt;li&gt;A new QOS for paper deadlines grants higher priority and waives max time limits.
+    &lt;ul&gt;
+      &lt;li&gt;This is reserved for upcoming paper deadlines.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Admins are emailed when a node enters the drain state, including log details for debugging.&lt;/li&gt;
+  &lt;li&gt;A new custom &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;savail&lt;/code&gt; command helps users find available systems.
+    &lt;ul&gt;
+      &lt;li&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;savail&lt;/code&gt; is also tied into CheckMK for logging.&lt;/li&gt;
+      &lt;li&gt;See &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm#check-available-resources-with-savail&quot;&gt;Check available resources with savail&lt;/a&gt;.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;hr /&gt;
+
+&lt;h2 id=&quot;-system-maintenance-and-accelerator-validation&quot;&gt;🔧 System Maintenance and Accelerator Validation&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;The Groq redeployment passed both control/status and regression tests.&lt;/li&gt;
+  &lt;li&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;gitlab-slurm-runner&lt;/code&gt; moved to &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;oswald03&lt;/code&gt;, and ThinLinc, KVM, and Ubuntu Desktop were deployed with Ansible on all &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;oswald0x&lt;/code&gt; systems.&lt;/li&gt;
+  &lt;li&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;maxwell&lt;/code&gt; NVIDIA drivers were fixed, and NVIDIA/CUDA packages are now excluded from unattended upgrades.
+    &lt;ul&gt;
+      &lt;li&gt;This should help with recent issues of automatic updates breaking the NVIDIA stack.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;oswald00&lt;/code&gt; and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;oswald02&lt;/code&gt; were experiencing CPU throttling caused by a faulting power supply.
+    &lt;ul&gt;
+      &lt;li&gt;They now run on one power supply instead of two.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Additional logging was added to pin down &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;fs01&lt;/code&gt; ZFS metadata slowdowns under heavy load.&lt;/li&gt;
+  &lt;li&gt;The Zenith systems are back online — now with 10G interfaces!&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;hr /&gt;
+
+&lt;h2 id=&quot;-neuromorphic-and-experimental-computing-laboratory-trc&quot;&gt;🎄 Neuromorphic and Experimental Computing Laboratory, TRC&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;The new lab space enables hands-on experimental research at the intersection of three main areas and their overlaps:
+    &lt;ul&gt;
+      &lt;li&gt;Experimental computing server and network infrastructure (ExCL)&lt;/li&gt;
+      &lt;li&gt;Future computing hands-on testbeds (neuromorphic, analog, and edge)&lt;/li&gt;
+      &lt;li&gt;Robotics&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;The overlaps cover the edge–cloud continuum, smart labs, embodied intelligence, and automated labs of the future.&lt;/li&gt;
+  &lt;li&gt;We made it by Christmas!&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;hr /&gt;
+
+&lt;h2 id=&quot;-claudecodex-hpc-tooling-improvements&quot;&gt;🤖 Claude/Codex HPC Tooling Improvements&lt;/h2&gt;
+
+&lt;p&gt;Agent tooling for the ExCL environment has been updated (full details in Slack).&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Claude/Codex-HPC temporary storage is now mounted on scratch instead of in home.&lt;/li&gt;
+  &lt;li&gt;No-Slurm mode is now the default, with strengthened sandboxing around Slurm commands.
+    &lt;ul&gt;
+      &lt;li&gt;An additional environment variable also runs the Slurm jobs in the sandbox.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Working-directory paths are preserved to improve Claude/Codex memory and tool behavior.&lt;/li&gt;
+  &lt;li&gt;Codex-HPC bubblewrap sandboxing inside the container has been fixed.&lt;/li&gt;
+  &lt;li&gt;See &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/claude-code&quot;&gt;Claude Code and Codex&lt;/a&gt; in the ExCL User Docs for documentation.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;hr /&gt;
+
+&lt;h2 id=&quot;-excl-calendar&quot;&gt;📅 ExCL Calendar&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Meeting and outage information will be posted to the ExCL event calendar, which automatically sends to the excl-users mailing list and the appropriate Slack channels.&lt;/li&gt;
+  &lt;li&gt;We suggest subscribing to the &lt;a href=&quot;https://excl.groups.io/g/users/calendar&quot;&gt;ExCL web calendar&lt;/a&gt; so you are notified of events — click &lt;strong&gt;Subscribe to Calendar&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;hr /&gt;
+
+&lt;h2 id=&quot;-questions--projects--comments--discussions&quot;&gt;💬 Questions / Projects / Comments / Discussions&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Slurm: exclusive vs. shared access — possibly at night
+    &lt;ul&gt;
+      &lt;li&gt;Policy issue to be sorted, specifically with respect to exclusive scheduling and LLM run scheduling&lt;/li&gt;
+      &lt;li&gt;Possible Slurm quota issues, and the best approach for time bounding&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+  &lt;li&gt;Stack your jobs in the queue to make the most of your fair-share priority.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;hr /&gt;
+
+&lt;h2 id=&quot;-summary&quot;&gt;📌 Summary&lt;/h2&gt;
+
+&lt;p&gt;December’s meeting focused on the Slurm-exclusive rollout: every user now has a Slurm account, fair-share priority decides who goes first when jobs compete (with GPUs and the most popular systems weighted more heavily), and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;hudson&lt;/code&gt; now has its own partitions. It also highlighted new Slurm conveniences such as GPU clock locking, a paper-deadline QOS, and the &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;savail&lt;/code&gt; command; recapped system maintenance including the Groq redeployment, &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;maxwell&lt;/code&gt; driver fixes, and the return of the Zenith systems; introduced the new Neuromorphic and Experimental Computing Laboratory at the TRC; and covered improvements to the Claude/Codex HPC agent tooling and a reminder to subscribe to the ExCL calendar.&lt;/p&gt;</content><author><name>{&quot;name&quot;=&gt;nil, &quot;avatar&quot;=&gt;nil, &quot;bio&quot;=&gt;nil, &quot;location&quot;=&gt;nil, &quot;email&quot;=&gt;nil, &quot;googlescholar&quot;=&gt;nil, &quot;orcid&quot;=&gt;nil, &quot;bitbucket&quot;=&gt;nil, &quot;github&quot;=&gt;nil, &quot;linkedin&quot;=&gt;nil}</name></author><category term="ExCL" /><category term="User Meetings" /><summary type="html">December 2026 ExCL meeting slides.</summary></entry><entry><title type="html">Slurm on ExCL Update: accounts, fair-share priority and GPU defaults</title><link href="https://www.excl.ornl.gov/excl/slurm-update-2026-10/" rel="alternate" type="text/html" title="Slurm on ExCL Update: accounts, fair-share priority and GPU defaults" /><published>2026-10-28T00:00:00-04:00</published><updated>2026-10-28T13:47:56-04:00</updated><id>https://www.excl.ornl.gov/excl/slurm-update-2026-10</id><content type="html" xml:base="https://www.excl.ornl.gov/excl/slurm-update-2026-10/">&lt;p&gt;To share the most popular systems more evenly, we’ve updated how Slurm on ExCL schedules jobs. Nothing is capped, and most job scripts keep working as they are. The &lt;a href=&quot;https://docs.excl.ornl.gov/quick-start-guides/slurm&quot;&gt;Slurm quick-start guide&lt;/a&gt; has the details.&lt;/p&gt;
 
 &lt;!--more--&gt;
 
@@ -1020,62 +1190,4 @@ from the Consortium for the Advancement of Scientific Software&lt;/p&gt;
 
 &lt;p&gt;ExCL continues to expand its heterogeneous computing capabilities across CPUs, GPUs, and emerging accelerator platforms. With growing AI and inference demands, our infrastructure roadmap remains focused on flexibility, containerization, and performance experimentation.&lt;/p&gt;
 
-&lt;p&gt;If you have questions, project ideas, or would like systems deployed with specific configurations (e.g., Apptainer), please reach out.&lt;/p&gt;</content><author><name>{&quot;name&quot;=&gt;nil, &quot;avatar&quot;=&gt;nil, &quot;bio&quot;=&gt;nil, &quot;location&quot;=&gt;nil, &quot;email&quot;=&gt;nil, &quot;googlescholar&quot;=&gt;nil, &quot;orcid&quot;=&gt;nil, &quot;bitbucket&quot;=&gt;nil, &quot;github&quot;=&gt;nil, &quot;linkedin&quot;=&gt;nil}</name></author><category term="ExCL" /><category term="User Meetings" /><summary type="html">February 2026 ExCL meeting slides.</summary></entry><entry><title type="html">ExCL January Meeting 2026</title><link href="https://www.excl.ornl.gov/excl/january-meeting-2026/" rel="alternate" type="text/html" title="ExCL January Meeting 2026" /><published>2026-01-15T00:00:00-05:00</published><updated>2026-01-15T14:49:37-05:00</updated><id>https://www.excl.ornl.gov/excl/january-meeting-2026</id><content type="html" xml:base="https://www.excl.ornl.gov/excl/january-meeting-2026/">&lt;p&gt;January 2026 ExCL meeting slides.&lt;/p&gt;
-
-&lt;!--more--&gt;
-
-&lt;object data=&quot;/assets/presentations/2026-01-january-excl-meeting.pdf&quot; type=&quot;application/pdf&quot; width=&quot;560&quot; height=&quot;700&quot;&gt;&lt;p&gt;It appears that you don&apos;t have a PDF plugin for this browser. You can &lt;a href=&quot;/assets/presentations/2026-01-january-excl-meeting.pdf&quot;&gt;click here to download the PDF file.&lt;/a&gt;&lt;/p&gt;&lt;/object&gt;
-
-&lt;hr /&gt;
-
-&lt;p&gt;Below is a LLM-generated summary from the meeting slides.&lt;/p&gt;
-
-&lt;hr /&gt;
-
-&lt;h2 id=&quot;highlights-from-the-january-2026-excl-monthly-meeting&quot;&gt;Highlights from the January 2026 ExCL Monthly Meeting&lt;/h2&gt;
-
-&lt;p&gt;&lt;strong&gt;1. Modernized Infrastructure &amp;amp; Growth&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;ExCL now supports &lt;strong&gt;98 users across 34 groups&lt;/strong&gt;, including &lt;strong&gt;66 external users from 29 organizations&lt;/strong&gt;.&lt;/li&gt;
-  &lt;li&gt;Significant contributions: &lt;strong&gt;11 papers, 2 journals, 27 presentations&lt;/strong&gt; citing ExCL in the past year.&lt;/li&gt;
-  &lt;li&gt;Focus on &lt;strong&gt;reliability, storage stability&lt;/strong&gt;, and &lt;strong&gt;user self-service&lt;/strong&gt; to accelerate research.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;2. TRC Lab A102: Expanding Capabilities&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;Dedicated space for &lt;strong&gt;embedded systems, microelectronics, AI, and neuromorphic computing&lt;/strong&gt;.&lt;/li&gt;
-  &lt;li&gt;Equipped with &lt;strong&gt;Zenith systems, AI-testbeds, neuromorphic testbeds&lt;/strong&gt;, and photonic-ready infrastructure.&lt;/li&gt;
-  &lt;li&gt;Future vision: &lt;strong&gt;Quantum, photonics, and automated AI-driven experimentation&lt;/strong&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;3. Preemptable Slurm Queues&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;Added &lt;strong&gt;nvidia-long&lt;/strong&gt; as a &lt;strong&gt;preemptable GPU queue&lt;/strong&gt; to improve utilization.&lt;/li&gt;
-  &lt;li&gt;Jobs can be requeued with &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;--requeue&lt;/code&gt; for long-running tasks.&lt;/li&gt;
-  &lt;li&gt;Documentation: https://docs.excl.ornl.gov/quick-start-guides/slurm.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;4. PYX Discussion: Accelerating AI/HPC Research&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;Introducing &lt;strong&gt;pyx&lt;/strong&gt;, a private GPU-aware package registry.&lt;/li&gt;
-  &lt;li&gt;Benefits:
-    &lt;ul&gt;
-      &lt;li&gt;&lt;strong&gt;Auto-detect hardware&lt;/strong&gt; and serve pre-built wheels.&lt;/li&gt;
-      &lt;li&gt;&lt;strong&gt;Shared build cache&lt;/strong&gt; for faster installs.&lt;/li&gt;
-      &lt;li&gt;&lt;strong&gt;Time-to-Science&lt;/strong&gt; reduced from 15+ minutes to &amp;lt;10 seconds.&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;Learn more: https://docs.pyx.dev/ and https://talkpython.fm/episodes/show/520/pyx-the-other-side-of-the-uv-coin-announcing-pyx.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;5. Other Ongoing Efforts&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;Networking for &lt;strong&gt;ExCL microelectronics and neuromorphic lab&lt;/strong&gt; to complete by Jan 20.&lt;/li&gt;
-  &lt;li&gt;Upcoming GPU deployments: &lt;strong&gt;Nvidia GeForce RTX 5090&lt;/strong&gt; and &lt;strong&gt;AMD Radeon RX 9070 XT&lt;/strong&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;p&gt;&lt;strong&gt;Stay Connected&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-  &lt;li&gt;Check out the inaugural &lt;strong&gt;ExCL Newsletter&lt;/strong&gt; for research highlights and best practices.&lt;/li&gt;
-  &lt;li&gt;For questions or collaborations, reach out to the ExCL team.&lt;/li&gt;
-&lt;/ul&gt;</content><author><name>{&quot;name&quot;=&gt;nil, &quot;avatar&quot;=&gt;nil, &quot;bio&quot;=&gt;nil, &quot;location&quot;=&gt;nil, &quot;email&quot;=&gt;nil, &quot;googlescholar&quot;=&gt;nil, &quot;orcid&quot;=&gt;nil, &quot;bitbucket&quot;=&gt;nil, &quot;github&quot;=&gt;nil, &quot;linkedin&quot;=&gt;nil}</name></author><category term="ExCL" /><category term="User Meetings" /><summary type="html">January 2026 ExCL meeting slides.</summary></entry></feed>
+&lt;p&gt;If you have questions, project ideas, or would like systems deployed with specific configurations (e.g., Apptainer), please reach out.&lt;/p&gt;</content><author><name>{&quot;name&quot;=&gt;nil, &quot;avatar&quot;=&gt;nil, &quot;bio&quot;=&gt;nil, &quot;location&quot;=&gt;nil, &quot;email&quot;=&gt;nil, &quot;googlescholar&quot;=&gt;nil, &quot;orcid&quot;=&gt;nil, &quot;bitbucket&quot;=&gt;nil, &quot;github&quot;=&gt;nil, &quot;linkedin&quot;=&gt;nil}</name></author><category term="ExCL" /><category term="User Meetings" /><summary type="html">February 2026 ExCL meeting slides.</summary></entry></feed>
